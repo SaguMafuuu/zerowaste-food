@@ -1,0 +1,17 @@
+.card-header-custom {
+  background-color: #0d3b66 !important;  /* Azul oscuro */
+  color: #ffffff !important;
+  border-bottom: 3px solid #ffa500;      /* Borde inferior opcional (naranja) */
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.card-header-success-custom {
+  background-color: #198754 !important;  /* Verde Bootstrap más controlado */
+  color: #fff !important;
+  border-bottom: 3px solid #145c37;       /* Verde más oscuro como detalle */
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 0.5px;
+}
+

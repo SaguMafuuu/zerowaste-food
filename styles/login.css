@@ -1,0 +1,7 @@
+.frosted-card {
+    width: 100%;
+    max-width: 360px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}

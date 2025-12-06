@@ -1,0 +1,29 @@
+ body {
+      padding-top: 70px;
+    }
+
+    .navbar-custom {
+      background-color: #f8fbff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .offcanvas-end {
+      width: 250px;
+    }
+
+    .offcanvas-header {
+      background-color: #f0f8ff;
+    }
+
+    .nav-link {
+      color: #0d1b2a;
+    }
+
+    .nav-link:hover {
+      color: #1d3557;
+    }
+
+    .logo {
+      width: auto;
+      height: 3rem; 
+    }

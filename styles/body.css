@@ -1,0 +1,4 @@
+body.bg-glass {
+    background: linear-gradient(135deg, #dfefff, #f5f9ff);
+    font-family: 'Segoe UI', sans-serif;
+}

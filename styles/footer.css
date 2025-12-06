@@ -1,0 +1,9 @@
+footer h5 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+footer ul li a:hover {
+  text-decoration: underline;
+  color: #ddd;
+}
